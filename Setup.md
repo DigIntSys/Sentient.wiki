@@ -1,5 +1,5 @@
 1. Clone the repository. 
 2. To use the oxford dictionary api, get the provided public test credentials [here](https://developer.oxforddictionaries.com/documentation/getting_started). Just click on an action and copy the app_id and app_key to your app.config file located in the startup project (Sentient).
-3. Set up your SQL server database by selecting the Restore Database option in SSMS and using the bak file in the [Documentations](https://github.com/DigIntSys/Sentient/blob/master/Database/Backups/) folder to generate the database.
+3. Set up your SQL server database by selecting the Restore Database option in SSMS and using the bak file in the [Backups](https://github.com/DigIntSys/Sentient/blob/master/Database/Backups/) folder to generate the database.
 4. Add your app id and key and connection string to the app.config file (you can use entity frame work update model from database option).
 5. Build and run the application. 
