@@ -1,0 +1,1 @@
+![Sentient component diagram](https://github.com/DigIntSys/Sentient/blob/master/Documentation/Diagrams/Components.jpg)
