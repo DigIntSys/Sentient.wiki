@@ -3,4 +3,4 @@
 3. Set up your SQL server database by selecting the Restore Database option in SSMS and using the bak file in the [Backups](https://github.com/DigIntSys/Sentient/blob/master/Database/Backups/) folder to generate the database.
 4. Add your connection string to the app.config file (you can use entity frame work update model from database option).
 5. Run unit tests to check if assemblies are being loaded properly.
-5. Build and run the application.
+6. Build and run the application.
