@@ -1,2 +1,0 @@
-Sentient is currently loading [assemblies dynamically](https://github.com/DigIntSys/Sentient/blob/master/Sentient/Factory.cs) which can cause dependency problems if you use external packages.
-To solve this issue, either reference these packages directly in the startup project or implement a node [factory](https://github.com/DigIntSys/Sentient/blob/master/Sentient.Resources/Interfaces/IFactory.cs) that best suits your design.
